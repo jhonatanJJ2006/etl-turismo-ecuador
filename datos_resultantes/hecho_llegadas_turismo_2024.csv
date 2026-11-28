@@ -1,0 +1,719 @@
+﻿anio,prov_clave,canton_clave,jefatura,mes,via,cont_res,llegadas
+2024,AZUAY,CUENCA,Aeropuerto Mariscal Lamar,2,Aérea,América,1
+2024,AZUAY,CUENCA,Aeropuerto Mariscal Lamar,5,Aérea,América,1
+2024,AZUAY,CUENCA,Aeropuerto Mariscal Lamar,6,Aérea,América,1
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,1,Terrestre,América,13043
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,1,Terrestre,Asia,44
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,1,Terrestre,Europa,377
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,1,Terrestre,Oceanía,9
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,1,Terrestre,África,10
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,2,Terrestre,América,6211
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,2,Terrestre,Asia,37
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,2,Terrestre,Europa,224
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,2,Terrestre,Oceanía,4
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,2,Terrestre,África,6
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,3,Terrestre,América,6150
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,3,Terrestre,Asia,46
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,3,Terrestre,Europa,261
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,3,Terrestre,Oceanía,6
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,3,Terrestre,África,5
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,4,Terrestre,América,6138
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,4,Terrestre,Asia,18
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,4,Terrestre,Europa,229
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,4,Terrestre,Oceanía,10
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,4,Terrestre,África,5
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,5,Terrestre,América,5995
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,5,Terrestre,Asia,30
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,5,Terrestre,Europa,206
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,5,Terrestre,Oceanía,6
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,5,Terrestre,África,3
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,6,Terrestre,América,8668
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,6,Terrestre,Asia,32
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,6,Terrestre,Europa,211
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,6,Terrestre,Oceanía,9
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,6,Terrestre,África,7
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,7,Terrestre,América,8551
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,7,Terrestre,Asia,21
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,7,Terrestre,Europa,319
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,7,Terrestre,Oceanía,25
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,7,Terrestre,África,8
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,8,Terrestre,América,8666
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,8,Terrestre,Asia,40
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,8,Terrestre,Europa,355
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,8,Terrestre,Oceanía,27
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,8,Terrestre,África,13
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,9,Terrestre,América,6607
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,9,Terrestre,Asia,40
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,9,Terrestre,Europa,289
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,9,Terrestre,Oceanía,33
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,9,Terrestre,África,6
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,10,Terrestre,América,8484
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,10,Terrestre,Asia,29
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,10,Terrestre,Europa,303
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,10,Terrestre,Oceanía,14
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,10,Terrestre,África,6
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,11,Terrestre,América,7045
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,11,Terrestre,Asia,41
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,11,Terrestre,Europa,315
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,11,Terrestre,Oceanía,14
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,11,Terrestre,África,9
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,12,Terrestre,América,9931
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,12,Terrestre,Asia,37
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,12,Terrestre,Europa,378
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,12,Terrestre,Oceanía,11
+2024,CARCHI,TULCAN,Centro Nacional de Atención Fronteriza Rumichaca,12,Terrestre,África,15
+2024,CARCHI,TULCAN,Unidad de Control Migratorio Frontera Terrestre Tufiño,4,Terrestre,América,1
+2024,CARCHI,TULCAN,Unidad de Control Migratorio Frontera Terrestre Tufiño,6,Terrestre,América,29
+2024,CARCHI,TULCAN,Unidad de Control Migratorio Frontera Terrestre Tufiño,7,Terrestre,América,9
+2024,CARCHI,TULCAN,Unidad de Control Migratorio Frontera Terrestre Tufiño,8,Terrestre,América,17
+2024,CARCHI,TULCAN,Unidad de Control Migratorio Frontera Terrestre Tufiño,9,Terrestre,América,17
+2024,CARCHI,TULCAN,Unidad de Control Migratorio Frontera Terrestre Tufiño,10,Terrestre,América,28
+2024,CARCHI,TULCAN,Unidad de Control Migratorio Frontera Terrestre Tufiño,11,Terrestre,América,2
+2024,CARCHI,TULCAN,Unidad de Control Migratorio Frontera Terrestre Tufiño,12,Terrestre,América,16
+2024,COTOPAXI,LATACUNGA,Aeropuerto Internacional Cotopaxi,2,Aérea,América,2
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,1,Terrestre,América,3839
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,1,Terrestre,Asia,16
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,1,Terrestre,Europa,219
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,1,Terrestre,Oceanía,15
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,1,Terrestre,África,1
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,2,Terrestre,América,2177
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,2,Terrestre,Asia,15
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,2,Terrestre,Europa,106
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,2,Terrestre,Oceanía,1
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,2,Terrestre,África,1
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,3,Terrestre,América,1809
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,3,Terrestre,Asia,9
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,3,Terrestre,Europa,108
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,3,Terrestre,Oceanía,6
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,3,Terrestre,África,2
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,4,Terrestre,América,1758
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,4,Terrestre,Asia,15
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,4,Terrestre,Europa,147
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,4,Terrestre,Oceanía,2
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,5,Terrestre,América,2543
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,5,Terrestre,Asia,54
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,5,Terrestre,Europa,236
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,5,Terrestre,Oceanía,10
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,5,Terrestre,África,6
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,6,Terrestre,América,3753
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,6,Terrestre,Asia,57
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,6,Terrestre,Europa,277
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,6,Terrestre,Oceanía,17
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,6,Terrestre,África,6
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,7,Terrestre,América,5552
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,7,Terrestre,Asia,38
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,7,Terrestre,Europa,309
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,7,Terrestre,Oceanía,19
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,7,Terrestre,África,6
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,8,Terrestre,América,5065
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,8,Terrestre,Asia,28
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,8,Terrestre,Europa,296
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,8,Terrestre,Oceanía,13
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,8,Terrestre,África,10
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,9,Terrestre,América,3846
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,9,Terrestre,Asia,32
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,9,Terrestre,Europa,194
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,9,Terrestre,Oceanía,10
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,9,Terrestre,África,4
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,10,Terrestre,América,4984
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,10,Terrestre,Asia,17
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,10,Terrestre,Europa,190
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,10,Terrestre,Oceanía,17
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,10,Terrestre,África,2
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,11,Terrestre,América,4106
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,11,Terrestre,Asia,20
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,11,Terrestre,Europa,211
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,11,Terrestre,Oceanía,17
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,11,Terrestre,África,4
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,12,Terrestre,América,5249
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,12,Terrestre,Asia,18
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,12,Terrestre,Europa,284
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,12,Terrestre,Oceanía,18
+2024,EL ORO,HUAQUILLAS,Centro Binacional de Atención Fronteriza Huaquillas,12,Terrestre,África,7
+2024,EL ORO,MACHALA,Unidad de Control Migratorio Puerto Marítimo Bolívar,4,Marítima,Asia,9
+2024,EL ORO,MACHALA,Unidad de Control Migratorio Puerto Marítimo Bolívar,4,Marítima,Europa,13
+2024,EL ORO,MACHALA,Unidad de Control Migratorio Puerto Marítimo Bolívar,5,Marítima,Europa,1
+2024,EL ORO,MACHALA,Unidad de Control Migratorio Puerto Marítimo Bolívar,8,Marítima,Asia,1
+2024,EL ORO,MACHALA,Unidad de Control Migratorio Puerto Marítimo Bolívar,12,Marítima,Asia,1
+2024,EL ORO,SANTA ROSA,Aeropuerto Internacional de Santa Rosa,6,Aérea,América,34
+2024,ESMERALDAS,ESMERALDAS,Aeropuerto Transfronterizo Coronel Carlos Concha Torres,3,Aérea,América,2
+2024,ESMERALDAS,ESMERALDAS,Aeropuerto Transfronterizo Coronel Carlos Concha Torres,7,Aérea,América,38
+2024,ESMERALDAS,ESMERALDAS,Aeropuerto Transfronterizo Coronel Carlos Concha Torres,7,Aérea,Europa,4
+2024,ESMERALDAS,ESMERALDAS,Aeropuerto Transfronterizo Coronel Carlos Concha Torres,8,Aérea,América,46
+2024,ESMERALDAS,ESMERALDAS,Aeropuerto Transfronterizo Coronel Carlos Concha Torres,8,Aérea,Europa,12
+2024,ESMERALDAS,ESMERALDAS,Aeropuerto Transfronterizo Coronel Carlos Concha Torres,9,Aérea,América,42
+2024,ESMERALDAS,ESMERALDAS,Aeropuerto Transfronterizo Coronel Carlos Concha Torres,9,Aérea,Europa,2
+2024,ESMERALDAS,ESMERALDAS,Aeropuerto Transfronterizo Coronel Carlos Concha Torres,10,Aérea,América,124
+2024,ESMERALDAS,ESMERALDAS,Aeropuerto Transfronterizo Coronel Carlos Concha Torres,11,Aérea,América,72
+2024,ESMERALDAS,ESMERALDAS,Aeropuerto Transfronterizo Coronel Carlos Concha Torres,11,Aérea,Europa,2
+2024,ESMERALDAS,ESMERALDAS,Aeropuerto Transfronterizo Coronel Carlos Concha Torres,11,Aérea,África,1
+2024,ESMERALDAS,ESMERALDAS,Aeropuerto Transfronterizo Coronel Carlos Concha Torres,12,Aérea,América,69
+2024,ESMERALDAS,ESMERALDAS,Aeropuerto Transfronterizo Coronel Carlos Concha Torres,12,Aérea,Europa,2
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,1,Marítima,Asia,23
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,1,Marítima,Europa,9
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,1,Marítima,África,3
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,2,Marítima,Asia,51
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,2,Marítima,Europa,10
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,3,Marítima,Asia,23
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,3,Marítima,Europa,13
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,4,Marítima,Asia,24
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,4,Marítima,Europa,24
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,4,Marítima,África,2
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,5,Marítima,América,12
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,5,Marítima,Asia,56
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,5,Marítima,Europa,20
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,6,Marítima,América,2
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,6,Marítima,Asia,47
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,6,Marítima,Europa,19
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,6,Marítima,África,1
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,7,Marítima,Asia,8
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,7,Marítima,Europa,3
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,8,Marítima,América,10
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,8,Marítima,Asia,51
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,8,Marítima,Europa,14
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,8,Marítima,África,1
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,9,Marítima,América,2
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,9,Marítima,Asia,12
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,9,Marítima,Europa,4
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,10,Marítima,América,8
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,10,Marítima,Asia,45
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,10,Marítima,Europa,4
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,11,Marítima,América,1
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,11,Marítima,Asia,26
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,11,Marítima,Europa,7
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,11,Marítima,África,3
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,12,Marítima,América,6
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,12,Marítima,Asia,74
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,12,Marítima,Europa,9
+2024,ESMERALDAS,ESMERALDAS,Unidad de Control Migratorio Puerto Marítimo Esmeraldas,12,Marítima,África,1
+2024,ESMERALDAS,SAN LORENZO,Unidad de Control Migratorio Puerto Fluvial San Lorenzo,1,Fluvial,América,57
+2024,ESMERALDAS,SAN LORENZO,Unidad de Control Migratorio Puerto Fluvial San Lorenzo,1,Fluvial,Europa,2
+2024,ESMERALDAS,SAN LORENZO,Unidad de Control Migratorio Puerto Fluvial San Lorenzo,2,Fluvial,América,28
+2024,ESMERALDAS,SAN LORENZO,Unidad de Control Migratorio Puerto Fluvial San Lorenzo,3,Fluvial,América,54
+2024,ESMERALDAS,SAN LORENZO,Unidad de Control Migratorio Puerto Fluvial San Lorenzo,3,Fluvial,Asia,1
+2024,ESMERALDAS,SAN LORENZO,Unidad de Control Migratorio Puerto Fluvial San Lorenzo,3,Fluvial,Europa,1
+2024,ESMERALDAS,SAN LORENZO,Unidad de Control Migratorio Puerto Fluvial San Lorenzo,4,Fluvial,América,40
+2024,ESMERALDAS,SAN LORENZO,Unidad de Control Migratorio Puerto Fluvial San Lorenzo,4,Fluvial,Asia,1
+2024,ESMERALDAS,SAN LORENZO,Unidad de Control Migratorio Puerto Fluvial San Lorenzo,5,Fluvial,América,48
+2024,ESMERALDAS,SAN LORENZO,Unidad de Control Migratorio Puerto Fluvial San Lorenzo,6,Fluvial,América,30
+2024,ESMERALDAS,SAN LORENZO,Unidad de Control Migratorio Puerto Fluvial San Lorenzo,7,Fluvial,América,35
+2024,ESMERALDAS,SAN LORENZO,Unidad de Control Migratorio Puerto Fluvial San Lorenzo,8,Fluvial,América,80
+2024,ESMERALDAS,SAN LORENZO,Unidad de Control Migratorio Puerto Fluvial San Lorenzo,9,Fluvial,América,57
+2024,ESMERALDAS,SAN LORENZO,Unidad de Control Migratorio Puerto Fluvial San Lorenzo,10,Fluvial,América,70
+2024,ESMERALDAS,SAN LORENZO,Unidad de Control Migratorio Puerto Fluvial San Lorenzo,11,Fluvial,América,81
+2024,ESMERALDAS,SAN LORENZO,Unidad de Control Migratorio Puerto Fluvial San Lorenzo,12,Fluvial,América,66
+2024,GALAPAGOS,SAN CRISTOBAL,Unidad de Control Migratorio Puerto Marítimo Baquerizo Moreno,1,Marítima,América,1
+2024,GALAPAGOS,SAN CRISTOBAL,Unidad de Control Migratorio Puerto Marítimo Baquerizo Moreno,2,Marítima,América,19
+2024,GALAPAGOS,SAN CRISTOBAL,Unidad de Control Migratorio Puerto Marítimo Baquerizo Moreno,2,Marítima,Asia,4
+2024,GALAPAGOS,SAN CRISTOBAL,Unidad de Control Migratorio Puerto Marítimo Baquerizo Moreno,2,Marítima,Europa,67
+2024,GALAPAGOS,SAN CRISTOBAL,Unidad de Control Migratorio Puerto Marítimo Baquerizo Moreno,2,Marítima,Oceanía,2
+2024,GALAPAGOS,SAN CRISTOBAL,Unidad de Control Migratorio Puerto Marítimo Baquerizo Moreno,3,Marítima,América,21
+2024,GALAPAGOS,SAN CRISTOBAL,Unidad de Control Migratorio Puerto Marítimo Baquerizo Moreno,3,Marítima,Europa,104
+2024,GALAPAGOS,SAN CRISTOBAL,Unidad de Control Migratorio Puerto Marítimo Baquerizo Moreno,3,Marítima,Oceanía,1
+2024,GALAPAGOS,SAN CRISTOBAL,Unidad de Control Migratorio Puerto Marítimo Baquerizo Moreno,3,Marítima,África,2
+2024,GALAPAGOS,SAN CRISTOBAL,Unidad de Control Migratorio Puerto Marítimo Baquerizo Moreno,4,Marítima,América,13
+2024,GALAPAGOS,SAN CRISTOBAL,Unidad de Control Migratorio Puerto Marítimo Baquerizo Moreno,4,Marítima,Asia,2
+2024,GALAPAGOS,SAN CRISTOBAL,Unidad de Control Migratorio Puerto Marítimo Baquerizo Moreno,4,Marítima,Europa,55
+2024,GALAPAGOS,SAN CRISTOBAL,Unidad de Control Migratorio Puerto Marítimo Baquerizo Moreno,4,Marítima,Oceanía,12
+2024,GALAPAGOS,SAN CRISTOBAL,Unidad de Control Migratorio Puerto Marítimo Baquerizo Moreno,4,Marítima,África,4
+2024,GALAPAGOS,SAN CRISTOBAL,Unidad de Control Migratorio Puerto Marítimo Baquerizo Moreno,5,Marítima,América,2
+2024,GALAPAGOS,SAN CRISTOBAL,Unidad de Control Migratorio Puerto Marítimo Baquerizo Moreno,5,Marítima,Asia,3
+2024,GALAPAGOS,SAN CRISTOBAL,Unidad de Control Migratorio Puerto Marítimo Baquerizo Moreno,5,Marítima,Europa,114
+2024,GALAPAGOS,SAN CRISTOBAL,Unidad de Control Migratorio Puerto Marítimo Baquerizo Moreno,5,Marítima,Oceanía,2
+2024,GALAPAGOS,SAN CRISTOBAL,Unidad de Control Migratorio Puerto Marítimo Baquerizo Moreno,5,Marítima,África,2
+2024,GALAPAGOS,SAN CRISTOBAL,Unidad de Control Migratorio Puerto Marítimo Baquerizo Moreno,6,Marítima,América,41
+2024,GALAPAGOS,SAN CRISTOBAL,Unidad de Control Migratorio Puerto Marítimo Baquerizo Moreno,6,Marítima,Asia,1
+2024,GALAPAGOS,SAN CRISTOBAL,Unidad de Control Migratorio Puerto Marítimo Baquerizo Moreno,6,Marítima,Europa,31
+2024,GALAPAGOS,SAN CRISTOBAL,Unidad de Control Migratorio Puerto Marítimo Baquerizo Moreno,6,Marítima,Oceanía,7
+2024,GALAPAGOS,SAN CRISTOBAL,Unidad de Control Migratorio Puerto Marítimo Baquerizo Moreno,7,Marítima,América,7
+2024,GALAPAGOS,SAN CRISTOBAL,Unidad de Control Migratorio Puerto Marítimo Baquerizo Moreno,7,Marítima,Asia,1
+2024,GALAPAGOS,SAN CRISTOBAL,Unidad de Control Migratorio Puerto Marítimo Baquerizo Moreno,7,Marítima,Europa,4
+2024,GALAPAGOS,SAN CRISTOBAL,Unidad de Control Migratorio Puerto Marítimo Baquerizo Moreno,7,Marítima,Oceanía,5
+2024,GALAPAGOS,SAN CRISTOBAL,Unidad de Control Migratorio Puerto Marítimo Baquerizo Moreno,7,Marítima,África,1
+2024,GALAPAGOS,SAN CRISTOBAL,Unidad de Control Migratorio Puerto Marítimo Baquerizo Moreno,8,Marítima,Europa,7
+2024,GALAPAGOS,SAN CRISTOBAL,Unidad de Control Migratorio Puerto Marítimo Baquerizo Moreno,11,Marítima,Europa,13
+2024,GALAPAGOS,SAN CRISTOBAL,Unidad de Control Migratorio Puerto Marítimo Baquerizo Moreno,12,Marítima,América,1
+2024,GALAPAGOS,SAN CRISTOBAL,Unidad de Control Migratorio Puerto Marítimo Baquerizo Moreno,12,Marítima,Asia,3
+2024,GALAPAGOS,SAN CRISTOBAL,Unidad de Control Migratorio Puerto Marítimo Baquerizo Moreno,12,Marítima,Europa,11
+2024,GALAPAGOS,SAN CRISTOBAL,Unidad de Control Migratorio Puerto Marítimo Baquerizo Moreno,12,Marítima,Oceanía,4
+2024,GALAPAGOS,SAN CRISTOBAL,Unidad de Control Migratorio Puerto Marítimo Baquerizo Moreno,12,Marítima,África,6
+2024,GALAPAGOS,SANTA CRUZ,Aeropuerto Seymour de Baltra,12,Aérea,América,1
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Ayora,1,Marítima,América,9
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Ayora,1,Marítima,Europa,19
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Ayora,1,Marítima,Oceanía,2
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Ayora,2,Marítima,América,27
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Ayora,2,Marítima,Europa,38
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Ayora,2,Marítima,Oceanía,6
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Ayora,3,Marítima,América,50
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Ayora,3,Marítima,Asia,1
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Ayora,3,Marítima,Europa,44
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Ayora,3,Marítima,Oceanía,8
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Ayora,4,Marítima,América,39
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Ayora,4,Marítima,Europa,67
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Ayora,4,Marítima,Oceanía,13
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Ayora,4,Marítima,África,3
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Ayora,5,Marítima,América,5
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Ayora,5,Marítima,Asia,5
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Ayora,5,Marítima,Europa,165
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Ayora,7,Marítima,Oceanía,2
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Ayora,8,Marítima,América,1
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Ayora,8,Marítima,Europa,6
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Ayora,10,Marítima,Europa,7
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Ayora,10,Marítima,Oceanía,2
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Ayora,11,Marítima,Asia,2
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Ayora,11,Marítima,Europa,5
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Ayora,12,Marítima,Europa,8
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Seymour,1,Marítima,América,1
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Seymour,1,Marítima,Asia,5
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Seymour,1,Marítima,Europa,22
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Seymour,1,Marítima,Oceanía,1
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Seymour,1,Marítima,África,3
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Seymour,2,Marítima,Europa,13
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Seymour,2,Marítima,Oceanía,1
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Seymour,2,Marítima,África,1
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Seymour,3,Marítima,América,4
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Seymour,3,Marítima,Europa,5
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Seymour,3,Marítima,Oceanía,2
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Seymour,3,Marítima,África,2
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Seymour,4,Marítima,América,7
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Seymour,4,Marítima,África,4
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Seymour,5,Marítima,América,7
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Seymour,5,Marítima,Europa,4
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Seymour,5,Marítima,Oceanía,1
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Seymour,7,Marítima,Europa,6
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Seymour,7,Marítima,Oceanía,3
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Seymour,7,Marítima,África,2
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Seymour,9,Marítima,América,3
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Seymour,9,Marítima,Asia,2
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Seymour,9,Marítima,Europa,5
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Seymour,9,Marítima,Oceanía,1
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Seymour,9,Marítima,África,2
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Seymour,11,Marítima,América,2
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Seymour,11,Marítima,Europa,6
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Seymour,11,Marítima,Oceanía,1
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Seymour,11,Marítima,África,4
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Seymour,12,Marítima,América,9
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Seymour,12,Marítima,Asia,2
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Seymour,12,Marítima,Europa,53
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Seymour,12,Marítima,Oceanía,3
+2024,GALAPAGOS,SANTA CRUZ,Unidad de Control Migratorio Puerto Marítimo Seymour,12,Marítima,África,5
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,1,Aérea,América,9373
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,1,Aérea,Asia,353
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,1,Aérea,Europa,2073
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,1,Aérea,Oceanía,130
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,1,Aérea,África,36
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,2,Aérea,América,9827
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,2,Aérea,Asia,241
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,2,Aérea,Europa,1698
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,2,Aérea,Oceanía,103
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,2,Aérea,África,16
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,3,Aérea,América,10176
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,3,Aérea,Asia,335
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,3,Aérea,Europa,1639
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,3,Aérea,Oceanía,101
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,3,Aérea,África,21
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,4,Aérea,América,9346
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,4,Aérea,Asia,313
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,4,Aérea,Europa,1438
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,4,Aérea,Oceanía,171
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,4,Aérea,África,20
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,5,Aérea,América,10664
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,5,Aérea,Asia,399
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,5,Aérea,Europa,1671
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,5,Aérea,Oceanía,207
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,5,Aérea,África,28
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,6,Aérea,América,14713
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,6,Aérea,Asia,534
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,6,Aérea,Europa,2166
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,6,Aérea,Oceanía,167
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,6,Aérea,África,33
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,7,Aérea,América,16588
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,7,Aérea,Asia,260
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,7,Aérea,Europa,2750
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,7,Aérea,Oceanía,130
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,7,Aérea,África,25
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,8,Aérea,América,13698
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,8,Aérea,Asia,225
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,8,Aérea,Europa,2294
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,8,Aérea,Oceanía,169
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,8,Aérea,África,24
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,9,Aérea,América,8937
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,9,Aérea,Asia,242
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,9,Aérea,Europa,1621
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,9,Aérea,Oceanía,219
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,9,Aérea,África,14
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,10,Aérea,América,10674
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,10,Aérea,Asia,279
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,10,Aérea,Europa,1673
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,10,Aérea,Oceanía,237
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,10,Aérea,África,25
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,11,Aérea,América,10316
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,11,Aérea,Asia,240
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,11,Aérea,Europa,1938
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,11,Aérea,Oceanía,240
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,11,Aérea,África,32
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,12,Aérea,América,15964
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,12,Aérea,Asia,301
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,12,Aérea,Europa,2690
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,12,Aérea,Oceanía,202
+2024,GUAYAS,GUAYAQUIL,Aeropuerto Internacional José Joaquín de Olmedo,12,Aérea,África,26
+2024,GUAYAS,GUAYAQUIL,Unidad de Control Migratorio Puerto Marítimo Guayaquil,3,Marítima,Asia,1
+2024,GUAYAS,GUAYAQUIL,Unidad de Control Migratorio Puerto Marítimo Guayaquil,4,Marítima,América,322
+2024,GUAYAS,GUAYAQUIL,Unidad de Control Migratorio Puerto Marítimo Guayaquil,4,Marítima,Asia,2
+2024,GUAYAS,GUAYAQUIL,Unidad de Control Migratorio Puerto Marítimo Guayaquil,4,Marítima,Europa,338
+2024,GUAYAS,GUAYAQUIL,Unidad de Control Migratorio Puerto Marítimo Guayaquil,4,Marítima,Oceanía,26
+2024,GUAYAS,GUAYAQUIL,Unidad de Control Migratorio Puerto Marítimo Guayaquil,6,Marítima,América,4
+2024,GUAYAS,GUAYAQUIL,Unidad de Control Migratorio Puerto Marítimo Guayaquil,6,Marítima,Asia,1
+2024,GUAYAS,GUAYAQUIL,Unidad de Control Migratorio Puerto Marítimo Guayaquil,6,Marítima,Europa,1
+2024,GUAYAS,GUAYAQUIL,Unidad de Control Migratorio Puerto Marítimo Guayaquil,7,Marítima,América,1
+2024,GUAYAS,GUAYAQUIL,Unidad de Control Migratorio Puerto Marítimo Guayaquil,9,Marítima,Asia,1
+2024,GUAYAS,GUAYAQUIL,Unidad de Control Migratorio Puerto Marítimo Guayaquil,11,Marítima,Asia,1
+2024,GUAYAS,GUAYAQUIL,Unidad de Control Migratorio Puerto Marítimo Posorja,8,Marítima,América,1
+2024,GUAYAS,GUAYAQUIL,Unidad de Control Migratorio Puerto Marítimo Posorja,10,Marítima,Europa,1
+2024,LOJA,ESPINDOLA,Unidad de Control Migratorio Frontera Terrestre Jimbura,1,Terrestre,América,5
+2024,LOJA,ESPINDOLA,Unidad de Control Migratorio Frontera Terrestre Jimbura,2,Terrestre,América,1
+2024,LOJA,ESPINDOLA,Unidad de Control Migratorio Frontera Terrestre Jimbura,3,Terrestre,América,1
+2024,LOJA,ESPINDOLA,Unidad de Control Migratorio Frontera Terrestre Jimbura,4,Terrestre,América,1
+2024,LOJA,ESPINDOLA,Unidad de Control Migratorio Frontera Terrestre Jimbura,5,Terrestre,América,1
+2024,LOJA,ESPINDOLA,Unidad de Control Migratorio Frontera Terrestre Jimbura,6,Terrestre,América,1
+2024,LOJA,ESPINDOLA,Unidad de Control Migratorio Frontera Terrestre Jimbura,7,Terrestre,América,8
+2024,LOJA,ESPINDOLA,Unidad de Control Migratorio Frontera Terrestre Jimbura,8,Terrestre,América,22
+2024,LOJA,ESPINDOLA,Unidad de Control Migratorio Frontera Terrestre Jimbura,9,Terrestre,América,8
+2024,LOJA,ESPINDOLA,Unidad de Control Migratorio Frontera Terrestre Jimbura,10,Terrestre,América,5
+2024,LOJA,ESPINDOLA,Unidad de Control Migratorio Frontera Terrestre Jimbura,11,Terrestre,América,23
+2024,LOJA,ESPINDOLA,Unidad de Control Migratorio Frontera Terrestre Jimbura,12,Terrestre,América,10
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,1,Terrestre,América,342
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,1,Terrestre,Europa,32
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,2,Terrestre,América,128
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,2,Terrestre,Europa,86
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,2,Terrestre,África,1
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,3,Terrestre,América,134
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,3,Terrestre,Europa,29
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,3,Terrestre,África,1
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,4,Terrestre,América,132
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,4,Terrestre,Asia,1
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,4,Terrestre,Europa,16
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,5,Terrestre,América,304
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,5,Terrestre,Europa,36
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,5,Terrestre,Oceanía,1
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,6,Terrestre,América,382
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,6,Terrestre,Asia,3
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,6,Terrestre,Europa,34
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,6,Terrestre,Oceanía,3
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,7,Terrestre,América,894
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,7,Terrestre,Asia,2
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,7,Terrestre,Europa,43
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,7,Terrestre,Oceanía,1
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,7,Terrestre,África,2
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,8,Terrestre,América,920
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,8,Terrestre,Asia,2
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,8,Terrestre,Europa,46
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,8,Terrestre,Oceanía,2
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,9,Terrestre,América,593
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,9,Terrestre,Asia,3
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,9,Terrestre,Europa,23
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,10,Terrestre,América,456
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,10,Terrestre,Asia,3
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,10,Terrestre,Europa,14
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,10,Terrestre,Oceanía,2
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,11,Terrestre,América,698
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,11,Terrestre,Asia,2
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,11,Terrestre,Europa,41
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,12,Terrestre,América,657
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,12,Terrestre,Asia,1
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,12,Terrestre,Europa,26
+2024,LOJA,MACARA,Unidad de Control Migratorio Frontera Terrestre Macara,12,Terrestre,África,1
+2024,LOJA,ZAPOTILLO,Unidad de Control Migratorio Frontera Terrestre Lalamor,1,Terrestre,América,290
+2024,LOJA,ZAPOTILLO,Unidad de Control Migratorio Frontera Terrestre Lalamor,1,Terrestre,Asia,3
+2024,LOJA,ZAPOTILLO,Unidad de Control Migratorio Frontera Terrestre Lalamor,1,Terrestre,Europa,2
+2024,LOJA,ZAPOTILLO,Unidad de Control Migratorio Frontera Terrestre Lalamor,2,Terrestre,América,108
+2024,LOJA,ZAPOTILLO,Unidad de Control Migratorio Frontera Terrestre Lalamor,2,Terrestre,Europa,9
+2024,LOJA,ZAPOTILLO,Unidad de Control Migratorio Frontera Terrestre Lalamor,3,Terrestre,América,87
+2024,LOJA,ZAPOTILLO,Unidad de Control Migratorio Frontera Terrestre Lalamor,3,Terrestre,Europa,6
+2024,LOJA,ZAPOTILLO,Unidad de Control Migratorio Frontera Terrestre Lalamor,4,Terrestre,América,88
+2024,LOJA,ZAPOTILLO,Unidad de Control Migratorio Frontera Terrestre Lalamor,4,Terrestre,Europa,6
+2024,LOJA,ZAPOTILLO,Unidad de Control Migratorio Frontera Terrestre Lalamor,4,Terrestre,África,5
+2024,LOJA,ZAPOTILLO,Unidad de Control Migratorio Frontera Terrestre Lalamor,5,Terrestre,América,107
+2024,LOJA,ZAPOTILLO,Unidad de Control Migratorio Frontera Terrestre Lalamor,5,Terrestre,Europa,2
+2024,LOJA,ZAPOTILLO,Unidad de Control Migratorio Frontera Terrestre Lalamor,6,Terrestre,América,127
+2024,LOJA,ZAPOTILLO,Unidad de Control Migratorio Frontera Terrestre Lalamor,6,Terrestre,Europa,14
+2024,LOJA,ZAPOTILLO,Unidad de Control Migratorio Frontera Terrestre Lalamor,7,Terrestre,América,320
+2024,LOJA,ZAPOTILLO,Unidad de Control Migratorio Frontera Terrestre Lalamor,7,Terrestre,Europa,8
+2024,LOJA,ZAPOTILLO,Unidad de Control Migratorio Frontera Terrestre Lalamor,7,Terrestre,África,1
+2024,LOJA,ZAPOTILLO,Unidad de Control Migratorio Frontera Terrestre Lalamor,8,Terrestre,América,274
+2024,LOJA,ZAPOTILLO,Unidad de Control Migratorio Frontera Terrestre Lalamor,8,Terrestre,Europa,7
+2024,LOJA,ZAPOTILLO,Unidad de Control Migratorio Frontera Terrestre Lalamor,9,Terrestre,América,195
+2024,LOJA,ZAPOTILLO,Unidad de Control Migratorio Frontera Terrestre Lalamor,9,Terrestre,Europa,8
+2024,LOJA,ZAPOTILLO,Unidad de Control Migratorio Frontera Terrestre Lalamor,10,Terrestre,América,189
+2024,LOJA,ZAPOTILLO,Unidad de Control Migratorio Frontera Terrestre Lalamor,10,Terrestre,Europa,8
+2024,LOJA,ZAPOTILLO,Unidad de Control Migratorio Frontera Terrestre Lalamor,10,Terrestre,África,1
+2024,LOJA,ZAPOTILLO,Unidad de Control Migratorio Frontera Terrestre Lalamor,11,Terrestre,América,156
+2024,LOJA,ZAPOTILLO,Unidad de Control Migratorio Frontera Terrestre Lalamor,11,Terrestre,Asia,1
+2024,LOJA,ZAPOTILLO,Unidad de Control Migratorio Frontera Terrestre Lalamor,11,Terrestre,Europa,16
+2024,LOJA,ZAPOTILLO,Unidad de Control Migratorio Frontera Terrestre Lalamor,12,Terrestre,América,371
+2024,LOJA,ZAPOTILLO,Unidad de Control Migratorio Frontera Terrestre Lalamor,12,Terrestre,Europa,6
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,1,Aérea,América,229
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,1,Aérea,Asia,2
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,1,Aérea,Europa,5
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,1,Aérea,Oceanía,3
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,2,Aérea,América,266
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,2,Aérea,Asia,3
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,2,Aérea,Europa,7
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,3,Aérea,América,332
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,3,Aérea,Europa,7
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,3,Aérea,Oceanía,3
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,3,Aérea,África,1
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,4,Aérea,América,357
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,4,Aérea,Asia,1
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,4,Aérea,Europa,12
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,4,Aérea,Oceanía,2
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,4,Aérea,África,2
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,5,Aérea,América,367
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,5,Aérea,Asia,3
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,5,Aérea,Europa,4
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,5,Aérea,Oceanía,1
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,5,Aérea,África,2
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,6,Aérea,América,400
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,6,Aérea,Asia,1
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,6,Aérea,Europa,9
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,7,Aérea,América,555
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,7,Aérea,Asia,1
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,7,Aérea,Europa,5
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,7,Aérea,Oceanía,2
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,8,Aérea,América,581
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,8,Aérea,Europa,3
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,8,Aérea,África,1
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,9,Aérea,América,313
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,9,Aérea,Europa,10
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,9,Aérea,África,2
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,10,Aérea,América,354
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,10,Aérea,Asia,4
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,10,Aérea,Europa,8
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,11,Aérea,América,330
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,11,Aérea,Asia,3
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,11,Aérea,Europa,4
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,11,Aérea,Oceanía,1
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,12,Aérea,América,352
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,12,Aérea,Asia,1
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,12,Aérea,Europa,7
+2024,MANABI,MANTA,Aeropuerto Internacional Eloy Alfaro,12,Aérea,Oceanía,1
+2024,MANABI,MANTA,Unidad de Control Migratorio Puerto Marítimo Manta,1,Marítima,América,9
+2024,MANABI,MANTA,Unidad de Control Migratorio Puerto Marítimo Manta,1,Marítima,Asia,7
+2024,MANABI,MANTA,Unidad de Control Migratorio Puerto Marítimo Manta,1,Marítima,Europa,7
+2024,MANABI,MANTA,Unidad de Control Migratorio Puerto Marítimo Manta,2,Marítima,América,6
+2024,MANABI,MANTA,Unidad de Control Migratorio Puerto Marítimo Manta,3,Marítima,América,11
+2024,MANABI,MANTA,Unidad de Control Migratorio Puerto Marítimo Manta,3,Marítima,Asia,3
+2024,MANABI,MANTA,Unidad de Control Migratorio Puerto Marítimo Manta,3,Marítima,Europa,1
+2024,MANABI,MANTA,Unidad de Control Migratorio Puerto Marítimo Manta,4,Marítima,América,6
+2024,MANABI,MANTA,Unidad de Control Migratorio Puerto Marítimo Manta,4,Marítima,Asia,2
+2024,MANABI,MANTA,Unidad de Control Migratorio Puerto Marítimo Manta,5,Marítima,América,4
+2024,MANABI,MANTA,Unidad de Control Migratorio Puerto Marítimo Manta,5,Marítima,Asia,2
+2024,MANABI,MANTA,Unidad de Control Migratorio Puerto Marítimo Manta,5,Marítima,Europa,8
+2024,MANABI,MANTA,Unidad de Control Migratorio Puerto Marítimo Manta,6,Marítima,América,1
+2024,MANABI,MANTA,Unidad de Control Migratorio Puerto Marítimo Manta,7,Marítima,América,12
+2024,MANABI,MANTA,Unidad de Control Migratorio Puerto Marítimo Manta,7,Marítima,Asia,1
+2024,MANABI,MANTA,Unidad de Control Migratorio Puerto Marítimo Manta,7,Marítima,Europa,5
+2024,MANABI,MANTA,Unidad de Control Migratorio Puerto Marítimo Manta,7,Marítima,Oceanía,24
+2024,MANABI,MANTA,Unidad de Control Migratorio Puerto Marítimo Manta,7,Marítima,África,2
+2024,MANABI,MANTA,Unidad de Control Migratorio Puerto Marítimo Manta,8,Marítima,América,4
+2024,MANABI,MANTA,Unidad de Control Migratorio Puerto Marítimo Manta,9,Marítima,América,6
+2024,MANABI,MANTA,Unidad de Control Migratorio Puerto Marítimo Manta,9,Marítima,Europa,1
+2024,MANABI,MANTA,Unidad de Control Migratorio Puerto Marítimo Manta,10,Marítima,América,43
+2024,MANABI,MANTA,Unidad de Control Migratorio Puerto Marítimo Manta,10,Marítima,Europa,107
+2024,MANABI,MANTA,Unidad de Control Migratorio Puerto Marítimo Manta,11,Marítima,América,35
+2024,MANABI,MANTA,Unidad de Control Migratorio Puerto Marítimo Manta,11,Marítima,Asia,20
+2024,MANABI,MANTA,Unidad de Control Migratorio Puerto Marítimo Manta,11,Marítima,Europa,8
+2024,MANABI,MANTA,Unidad de Control Migratorio Puerto Marítimo Manta,11,Marítima,Oceanía,2
+2024,MANABI,MANTA,Unidad de Control Migratorio Puerto Marítimo Manta,12,Marítima,América,133
+2024,MANABI,MANTA,Unidad de Control Migratorio Puerto Marítimo Manta,12,Marítima,Asia,4
+2024,MANABI,MANTA,Unidad de Control Migratorio Puerto Marítimo Manta,12,Marítima,Europa,4
+2024,MANABI,MANTA,Unidad de Control Migratorio Puerto Marítimo Manta,12,Marítima,Oceanía,4
+2024,ORELLANA,AGUARICO,Unidad de Control Migratorio Puerto Fluvial Nuevo Rocafuerte,1,Fluvial,América,10
+2024,ORELLANA,AGUARICO,Unidad de Control Migratorio Puerto Fluvial Nuevo Rocafuerte,1,Fluvial,Europa,7
+2024,ORELLANA,AGUARICO,Unidad de Control Migratorio Puerto Fluvial Nuevo Rocafuerte,2,Fluvial,América,3
+2024,ORELLANA,AGUARICO,Unidad de Control Migratorio Puerto Fluvial Nuevo Rocafuerte,2,Fluvial,Europa,7
+2024,ORELLANA,AGUARICO,Unidad de Control Migratorio Puerto Fluvial Nuevo Rocafuerte,3,Fluvial,América,7
+2024,ORELLANA,AGUARICO,Unidad de Control Migratorio Puerto Fluvial Nuevo Rocafuerte,3,Fluvial,Europa,1
+2024,ORELLANA,AGUARICO,Unidad de Control Migratorio Puerto Fluvial Nuevo Rocafuerte,4,Fluvial,América,9
+2024,ORELLANA,AGUARICO,Unidad de Control Migratorio Puerto Fluvial Nuevo Rocafuerte,4,Fluvial,Europa,8
+2024,ORELLANA,AGUARICO,Unidad de Control Migratorio Puerto Fluvial Nuevo Rocafuerte,5,Fluvial,América,1
+2024,ORELLANA,AGUARICO,Unidad de Control Migratorio Puerto Fluvial Nuevo Rocafuerte,5,Fluvial,Europa,4
+2024,ORELLANA,AGUARICO,Unidad de Control Migratorio Puerto Fluvial Nuevo Rocafuerte,6,Fluvial,América,12
+2024,ORELLANA,AGUARICO,Unidad de Control Migratorio Puerto Fluvial Nuevo Rocafuerte,6,Fluvial,Asia,1
+2024,ORELLANA,AGUARICO,Unidad de Control Migratorio Puerto Fluvial Nuevo Rocafuerte,6,Fluvial,Europa,10
+2024,ORELLANA,AGUARICO,Unidad de Control Migratorio Puerto Fluvial Nuevo Rocafuerte,7,Fluvial,América,5
+2024,ORELLANA,AGUARICO,Unidad de Control Migratorio Puerto Fluvial Nuevo Rocafuerte,7,Fluvial,Asia,2
+2024,ORELLANA,AGUARICO,Unidad de Control Migratorio Puerto Fluvial Nuevo Rocafuerte,7,Fluvial,Europa,12
+2024,ORELLANA,AGUARICO,Unidad de Control Migratorio Puerto Fluvial Nuevo Rocafuerte,8,Fluvial,América,6
+2024,ORELLANA,AGUARICO,Unidad de Control Migratorio Puerto Fluvial Nuevo Rocafuerte,8,Fluvial,Europa,10
+2024,ORELLANA,AGUARICO,Unidad de Control Migratorio Puerto Fluvial Nuevo Rocafuerte,8,Fluvial,Oceanía,2
+2024,ORELLANA,AGUARICO,Unidad de Control Migratorio Puerto Fluvial Nuevo Rocafuerte,9,Fluvial,América,6
+2024,ORELLANA,AGUARICO,Unidad de Control Migratorio Puerto Fluvial Nuevo Rocafuerte,9,Fluvial,Europa,6
+2024,ORELLANA,AGUARICO,Unidad de Control Migratorio Puerto Fluvial Nuevo Rocafuerte,10,Fluvial,América,12
+2024,ORELLANA,AGUARICO,Unidad de Control Migratorio Puerto Fluvial Nuevo Rocafuerte,10,Fluvial,Europa,6
+2024,ORELLANA,AGUARICO,Unidad de Control Migratorio Puerto Fluvial Nuevo Rocafuerte,10,Fluvial,Oceanía,1
+2024,ORELLANA,AGUARICO,Unidad de Control Migratorio Puerto Fluvial Nuevo Rocafuerte,11,Fluvial,América,5
+2024,ORELLANA,AGUARICO,Unidad de Control Migratorio Puerto Fluvial Nuevo Rocafuerte,11,Fluvial,Europa,8
+2024,ORELLANA,AGUARICO,Unidad de Control Migratorio Puerto Fluvial Nuevo Rocafuerte,12,Fluvial,América,7
+2024,ORELLANA,AGUARICO,Unidad de Control Migratorio Puerto Fluvial Nuevo Rocafuerte,12,Fluvial,Europa,6
+2024,ORELLANA,AGUARICO,Unidad de Control Migratorio Puerto Fluvial Nuevo Rocafuerte,12,Fluvial,Oceanía,2
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,1,Aérea,América,17746
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,1,Aérea,Asia,3220
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,1,Aérea,Europa,6368
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,1,Aérea,No especificado,1
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,1,Aérea,Oceanía,402
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,1,Aérea,África,79
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,2,Aérea,América,17984
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,2,Aérea,Asia,2019
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,2,Aérea,Europa,6923
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,2,Aérea,Oceanía,319
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,2,Aérea,África,75
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,3,Aérea,América,22434
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,3,Aérea,Asia,2892
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,3,Aérea,Europa,6695
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,3,Aérea,Oceanía,370
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,3,Aérea,África,73
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,4,Aérea,América,17991
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,4,Aérea,Asia,3119
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,4,Aérea,Europa,5495
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,4,Aérea,No especificado,1
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,4,Aérea,Oceanía,454
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,4,Aérea,África,57
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,5,Aérea,América,20586
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,5,Aérea,Asia,2254
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,5,Aérea,Europa,5089
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,5,Aérea,No especificado,1
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,5,Aérea,Oceanía,469
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,5,Aérea,África,79
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,6,Aérea,América,26706
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,6,Aérea,Asia,2232
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,6,Aérea,Europa,6121
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,6,Aérea,No especificado,2
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,6,Aérea,Oceanía,317
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,6,Aérea,África,75
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,7,Aérea,América,25295
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,7,Aérea,Asia,710
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,7,Aérea,Europa,9219
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,7,Aérea,No especificado,2
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,7,Aérea,Oceanía,315
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,7,Aérea,África,75
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,8,Aérea,América,19243
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,8,Aérea,Asia,790
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,8,Aérea,Europa,7957
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,8,Aérea,No especificado,2
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,8,Aérea,Oceanía,394
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,8,Aérea,África,58
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,9,Aérea,América,16245
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,9,Aérea,Asia,655
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,9,Aérea,Europa,5861
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,9,Aérea,Oceanía,497
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,9,Aérea,África,95
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,10,Aérea,América,18483
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,10,Aérea,Asia,795
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,10,Aérea,Europa,6866
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,10,Aérea,Oceanía,546
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,10,Aérea,África,52
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,11,Aérea,América,18722
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,11,Aérea,Asia,688
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,11,Aérea,Europa,8025
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,11,Aérea,Oceanía,466
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,11,Aérea,África,67
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,12,Aérea,América,25152
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,12,Aérea,Asia,692
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,12,Aérea,Europa,8183
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,12,Aérea,Oceanía,463
+2024,PICHINCHA,QUITO,Aeropuerto Internacional Mariscal Sucre,12,Aérea,África,86
+2024,SANTA ELENA,SALINAS,Unidad de Control Migratorio Puerto Marítimo La Libertad,1,Marítima,América,3
+2024,SANTA ELENA,SALINAS,Unidad de Control Migratorio Puerto Marítimo La Libertad,2,Marítima,América,1
+2024,SANTA ELENA,SALINAS,Unidad de Control Migratorio Puerto Marítimo La Libertad,3,Marítima,América,3
+2024,SANTA ELENA,SALINAS,Unidad de Control Migratorio Puerto Marítimo La Libertad,4,Marítima,América,9
+2024,SANTA ELENA,SALINAS,Unidad de Control Migratorio Puerto Marítimo La Libertad,4,Marítima,Asia,20
+2024,SANTA ELENA,SALINAS,Unidad de Control Migratorio Puerto Marítimo La Libertad,4,Marítima,Europa,15
+2024,SANTA ELENA,SALINAS,Unidad de Control Migratorio Puerto Marítimo La Libertad,4,Marítima,Oceanía,1
+2024,SANTA ELENA,SALINAS,Unidad de Control Migratorio Puerto Marítimo La Libertad,5,Marítima,América,6
+2024,SANTA ELENA,SALINAS,Unidad de Control Migratorio Puerto Marítimo La Libertad,6,Marítima,América,1
+2024,SANTA ELENA,SALINAS,Unidad de Control Migratorio Puerto Marítimo La Libertad,6,Marítima,Asia,29
+2024,SANTA ELENA,SALINAS,Unidad de Control Migratorio Puerto Marítimo La Libertad,6,Marítima,Europa,1
+2024,SANTA ELENA,SALINAS,Unidad de Control Migratorio Puerto Marítimo La Libertad,7,Marítima,América,1
+2024,SANTA ELENA,SALINAS,Unidad de Control Migratorio Puerto Marítimo La Libertad,7,Marítima,Asia,2
+2024,SANTA ELENA,SALINAS,Unidad de Control Migratorio Puerto Marítimo La Libertad,8,Marítima,América,2
+2024,SANTA ELENA,SALINAS,Unidad de Control Migratorio Puerto Marítimo La Libertad,8,Marítima,Asia,3
+2024,SANTA ELENA,SALINAS,Unidad de Control Migratorio Puerto Marítimo La Libertad,9,Marítima,América,8
+2024,SANTA ELENA,SALINAS,Unidad de Control Migratorio Puerto Marítimo La Libertad,9,Marítima,Asia,25
+2024,SANTA ELENA,SALINAS,Unidad de Control Migratorio Puerto Marítimo La Libertad,10,Marítima,América,1
+2024,SANTA ELENA,SALINAS,Unidad de Control Migratorio Puerto Marítimo La Libertad,10,Marítima,Asia,1
+2024,SANTA ELENA,SALINAS,Unidad de Control Migratorio Puerto Marítimo La Libertad,10,Marítima,Europa,1
+2024,SANTA ELENA,SALINAS,Unidad de Control Migratorio Puerto Marítimo La Libertad,12,Marítima,América,5
+2024,SANTA ELENA,SALINAS,Unidad de Control Migratorio Puerto Marítimo La Libertad,12,Marítima,Europa,1
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,1,Terrestre,América,1039
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,1,Terrestre,Europa,28
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,1,Terrestre,África,3
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,2,Terrestre,América,471
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,2,Terrestre,Europa,18
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,2,Terrestre,África,1
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,3,Terrestre,América,582
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,3,Terrestre,Europa,23
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,3,Terrestre,África,1
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,4,Terrestre,América,603
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,4,Terrestre,Asia,1
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,4,Terrestre,Europa,13
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,5,Terrestre,América,581
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,5,Terrestre,Asia,2
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,5,Terrestre,Europa,25
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,5,Terrestre,Oceanía,4
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,6,Terrestre,América,868
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,6,Terrestre,Asia,2
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,6,Terrestre,Europa,30
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,6,Terrestre,África,1
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,7,Terrestre,América,956
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,7,Terrestre,Europa,27
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,7,Terrestre,Oceanía,1
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,8,Terrestre,América,801
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,8,Terrestre,Europa,19
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,8,Terrestre,Oceanía,1
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,8,Terrestre,África,2
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,9,Terrestre,América,583
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,9,Terrestre,Asia,3
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,9,Terrestre,Europa,37
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,10,Terrestre,América,871
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,10,Terrestre,Europa,28
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,10,Terrestre,África,1
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,11,Terrestre,América,797
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,11,Terrestre,Asia,1
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,11,Terrestre,Europa,49
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,11,Terrestre,Oceanía,2
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,12,Terrestre,América,1063
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,12,Terrestre,Asia,2
+2024,SUCUMBIOS,SUCUMBIOS,Centro Binacional de Atención Fronteriza San Miguel,12,Terrestre,Europa,25
+2024,ZAMORA CHINCHIPE,CHINCHIPE,Unidad de Control Migratorio Frontera Terrestre La Balsa,1,Terrestre,América,211
+2024,ZAMORA CHINCHIPE,CHINCHIPE,Unidad de Control Migratorio Frontera Terrestre La Balsa,1,Terrestre,Europa,17
+2024,ZAMORA CHINCHIPE,CHINCHIPE,Unidad de Control Migratorio Frontera Terrestre La Balsa,2,Terrestre,América,47
+2024,ZAMORA CHINCHIPE,CHINCHIPE,Unidad de Control Migratorio Frontera Terrestre La Balsa,2,Terrestre,Europa,16
+2024,ZAMORA CHINCHIPE,CHINCHIPE,Unidad de Control Migratorio Frontera Terrestre La Balsa,3,Terrestre,América,40
+2024,ZAMORA CHINCHIPE,CHINCHIPE,Unidad de Control Migratorio Frontera Terrestre La Balsa,3,Terrestre,Europa,18
+2024,ZAMORA CHINCHIPE,CHINCHIPE,Unidad de Control Migratorio Frontera Terrestre La Balsa,4,Terrestre,América,24
+2024,ZAMORA CHINCHIPE,CHINCHIPE,Unidad de Control Migratorio Frontera Terrestre La Balsa,4,Terrestre,Asia,3
+2024,ZAMORA CHINCHIPE,CHINCHIPE,Unidad de Control Migratorio Frontera Terrestre La Balsa,4,Terrestre,Europa,11
+2024,ZAMORA CHINCHIPE,CHINCHIPE,Unidad de Control Migratorio Frontera Terrestre La Balsa,5,Terrestre,América,82
+2024,ZAMORA CHINCHIPE,CHINCHIPE,Unidad de Control Migratorio Frontera Terrestre La Balsa,5,Terrestre,Asia,1
+2024,ZAMORA CHINCHIPE,CHINCHIPE,Unidad de Control Migratorio Frontera Terrestre La Balsa,5,Terrestre,Europa,18
+2024,ZAMORA CHINCHIPE,CHINCHIPE,Unidad de Control Migratorio Frontera Terrestre La Balsa,6,Terrestre,América,191
+2024,ZAMORA CHINCHIPE,CHINCHIPE,Unidad de Control Migratorio Frontera Terrestre La Balsa,6,Terrestre,Europa,20
+2024,ZAMORA CHINCHIPE,CHINCHIPE,Unidad de Control Migratorio Frontera Terrestre La Balsa,6,Terrestre,África,2
+2024,ZAMORA CHINCHIPE,CHINCHIPE,Unidad de Control Migratorio Frontera Terrestre La Balsa,7,Terrestre,América,403
+2024,ZAMORA CHINCHIPE,CHINCHIPE,Unidad de Control Migratorio Frontera Terrestre La Balsa,7,Terrestre,Asia,2
+2024,ZAMORA CHINCHIPE,CHINCHIPE,Unidad de Control Migratorio Frontera Terrestre La Balsa,7,Terrestre,Europa,15
+2024,ZAMORA CHINCHIPE,CHINCHIPE,Unidad de Control Migratorio Frontera Terrestre La Balsa,7,Terrestre,Oceanía,2
+2024,ZAMORA CHINCHIPE,CHINCHIPE,Unidad de Control Migratorio Frontera Terrestre La Balsa,8,Terrestre,América,363
+2024,ZAMORA CHINCHIPE,CHINCHIPE,Unidad de Control Migratorio Frontera Terrestre La Balsa,8,Terrestre,Europa,34
+2024,ZAMORA CHINCHIPE,CHINCHIPE,Unidad de Control Migratorio Frontera Terrestre La Balsa,8,Terrestre,Oceanía,1
+2024,ZAMORA CHINCHIPE,CHINCHIPE,Unidad de Control Migratorio Frontera Terrestre La Balsa,9,Terrestre,América,203
+2024,ZAMORA CHINCHIPE,CHINCHIPE,Unidad de Control Migratorio Frontera Terrestre La Balsa,9,Terrestre,Asia,1
+2024,ZAMORA CHINCHIPE,CHINCHIPE,Unidad de Control Migratorio Frontera Terrestre La Balsa,9,Terrestre,Europa,56
+2024,ZAMORA CHINCHIPE,CHINCHIPE,Unidad de Control Migratorio Frontera Terrestre La Balsa,10,Terrestre,América,412
+2024,ZAMORA CHINCHIPE,CHINCHIPE,Unidad de Control Migratorio Frontera Terrestre La Balsa,10,Terrestre,Europa,27
+2024,ZAMORA CHINCHIPE,CHINCHIPE,Unidad de Control Migratorio Frontera Terrestre La Balsa,11,Terrestre,América,341
+2024,ZAMORA CHINCHIPE,CHINCHIPE,Unidad de Control Migratorio Frontera Terrestre La Balsa,11,Terrestre,Europa,26
+2024,ZAMORA CHINCHIPE,CHINCHIPE,Unidad de Control Migratorio Frontera Terrestre La Balsa,11,Terrestre,Oceanía,1
+2024,ZAMORA CHINCHIPE,CHINCHIPE,Unidad de Control Migratorio Frontera Terrestre La Balsa,12,Terrestre,América,338
+2024,ZAMORA CHINCHIPE,CHINCHIPE,Unidad de Control Migratorio Frontera Terrestre La Balsa,12,Terrestre,Europa,14

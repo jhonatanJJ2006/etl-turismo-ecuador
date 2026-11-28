@@ -1,0 +1,35 @@
+{
+  "catastro_leidas": 30051,
+  "esi_leidas": 6153591,
+  "esi_filtradas": 703110,
+  "catastro_dup_exactos": 8,
+  "catastro_placeholders_a_nulo": 827,
+  "catastro_dup_numero_registro": 2,
+  "catastro_ruc_codigo_repetido_filas": 1151,
+  "catastro_html_limpiado": 306,
+  "distintos_actividad_grupo": [
+    13,
+    7
+  ],
+  "distintos_clasificacion_norm": [
+    43,
+    35
+  ],
+  "distintos_categoria_norm": [
+    62,
+    43
+  ],
+  "catastro_final": 30041,
+  "esi_sin_especificar_cont_res": 9,
+  "esi_id_duplicados_filtrado": 0,
+  "esi_prov_sin_par": [],
+  "esi_canton_sin_par": [],
+  "filas_salida": {
+    "catastro_limpio": 30041,
+    "hecho_llegadas_turismo_2024": 718,
+    "dim_provincia": 24,
+    "turismo_provincia_2024": 24,
+    "turismo_canton_2024": 212,
+    "llegadas_mes_provincia_2024": 147
+  }
+}

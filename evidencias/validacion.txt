@@ -1,0 +1,25 @@
+[OK ] Las 24 provincias del catastro están en la salida provincial (24)
+[OK ] Todas las provincias tienen código DPA válido de 2 dígitos
+[OK ] Ninguna provincia del ESI quedó sin par en el catastro ([])
+[OK ] Ningún cantón de jefatura del ESI quedó sin par ([])
+[OK ] Provincias con jefatura de migración = 14 (14)
+[OK ] Establecimientos: 30,051 leídos - 8 duplicados exactos - 2 colisiones de registro = 30,041 = filas limpias = suma provincial = suma cantonal
+[OK ] Llegadas de extranjeros por turismo = 703,110 en hecho, provincia, cantón y mes
+[OK ] Llegadas coinciden con el conteo independiente de 01_explorar.py (703.110)
+[OK ] Llegadas por provincia idénticas al diagnóstico independiente (diferencias: {})
+[OK ] Suma por medio de transporte (llegadas_aerea, llegadas_fluvial, llegadas_maritima, llegadas_terrestre) = llegadas_turismo en cada provincia
+[OK ] Suma por grupo de actividad = establecimientos en cada provincia
+[OK ] Provincias sin jefatura tienen 0 llegadas y las con jefatura > 0
+[OK ] Número de Registro único en catastro_limpio
+[OK ] Sin duplicados exactos en catastro_limpio
+[OK ] Claves de enlace sin nulos (prov_clave, canton_clave)
+[OK ] Tipo de parroquia con valores homologados ['No especificado', 'Rural', 'Urbana']
+[OK ] Código de establecimiento con 3 dígitos
+[OK ] Sin etiquetas HTML en referencias de dirección
+[OK ] Categoría reducida de 62 a 43 etiquetas
+[OK ] Meses del 1 al 12 y sin valores negativos
+[OK ] Sin espacios sobrantes en nombre comercial
+[OK ] Tablas SQLite con el mismo número de filas que los CSV {'catastro_limpio': 30041, 'hecho_llegadas_turismo_2024': 718, 'dim_provincia': 24, 'turismo_provincia_2024': 24, 'turismo_canton_2024': 212, 'llegadas_mes_provincia_2024': 147}
+[OK ] Consulta SQL de control sobre turismo_provincia_2024: (703110, 30041)
+
+Resultado: 23/23 comprobaciones superadas

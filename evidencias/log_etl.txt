@@ -1,0 +1,31 @@
+[22:15:43] EXTRACCIÓN
+[22:15:49]   Catastro: 30,051 filas x 20 columnas desde 1era-quincena-febrero-catastro-nacional-2025-banecuador.xlsx
+[22:16:19]   ESI 2024: 6,153,591 movimientos leídos por trozos desde esi_2024.zip
+[22:16:19]   ESI 2024: 703,110 tras filtrar Entrada + Extranjero + Turismo
+[22:16:19] TRANSFORMACIÓN catastro
+[22:16:19]   T1 duplicados exactos eliminados: 8 -> 30,043 filas
+[22:16:20]   T2 espacios recortados y celdas en blanco convertidas a nulo en las 20 columnas
+[22:16:20]   T3 valores de relleno ('0', 'NO', 'SN') en contacto -> nulo: 827
+[22:16:20]   T4 grano = Número de Registro; colisiones resueltas (ratificado y más reciente): 2 -> 30,041 filas
+[22:16:20]   T5 código de establecimiento a 3 dígitos; 1151 filas con RUC+código repetido se conservan y se marcan (son registros distintos del mismo local)
+[22:16:20]   T6 tipo de parroquia homologado: ['No especificado', 'Rural', 'Urbana']
+[22:16:20]   T7 etiquetas HTML eliminadas en 306 referencias de dirección
+[22:16:20]   T8 Actividad / Modalidad: 13 etiquetas -> 7 tras homologar
+[22:16:20]   T8 Clasificación: 43 etiquetas -> 35 tras homologar
+[22:16:20]   T8 Categoría: 62 etiquetas -> 43 tras homologar
+[22:16:20]   T9 claves prov_clave / canton_clave generadas y código DPA asignado a las 24 provincias
+[22:16:21] TRANSFORMACIÓN ESI
+[22:16:21]   T10 'Sin especificar' tratado como ausente (continente de residencia: 9)
+[22:16:21]   T11 medio de transporte estandarizado (corrige 'Vía Marítimo') y mes en texto -> número
+[22:16:24]   T12 claves de provincia y cantón de la jefatura normalizadas con la misma función que el catastro
+[22:16:25]   T13 agregación: 703,110 movimientos -> 718 filas de hecho agregado
+[22:16:25] INTEGRACIÓN
+[22:16:25]   Provincial: LEFT JOIN 24 provincias catastro x 14 provincias ESI -> 24 filas; 14 con jefatura; ESI sin par: []
+[22:16:25]   Cantonal: LEFT JOIN 212 cantones catastro x 20 cantones ESI -> 212 filas; ESI sin par: []
+[22:16:25] CARGA
+[22:16:26]   catastro_limpio: 30,041 filas -> CSV y tabla SQLite
+[22:16:26]   hecho_llegadas_turismo_2024: 718 filas -> CSV y tabla SQLite
+[22:16:26]   dim_provincia: 24 filas -> CSV y tabla SQLite
+[22:16:26]   turismo_provincia_2024: 24 filas -> CSV y tabla SQLite
+[22:16:26]   turismo_canton_2024: 212 filas -> CSV y tabla SQLite
+[22:16:26]   llegadas_mes_provincia_2024: 147 filas -> CSV y tabla SQLite
